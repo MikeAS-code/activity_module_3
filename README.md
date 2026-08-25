@@ -32,6 +32,7 @@ No se deberán utilizar Selenium, Playwright, BeautifulSoup ni APIs externas par
 Por cada producto se deberán extraer los siguientes campos:
 
 ```text
+url
 title
 price
 image_main
@@ -226,6 +227,7 @@ El resultado de un producto deberá tener una estructura similar a:
 
 ```python
 {
+    "url":"URL del producto",
     "title": "Nombre del producto",
     "price": 56000.00,
     "image_main": "https://example.com/main-image.webp",
@@ -946,6 +948,7 @@ Además, internamente cada producto deberá mantener una estructura equivalente 
 
 ```python
 {
+    "url":str|None,
     "title": str | None,
     "price": float | None,
     "image_main": str | None,
